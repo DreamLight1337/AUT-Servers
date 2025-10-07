@@ -1,7 +1,7 @@
 [
   {
     "$type": "StaticHttpRegionInfo, Assembly-CSharp",
-    "Name": "<color=#00E0FF>碧水港</color><color=#ffff00>[香港]</color>",
+    "Name": "<color=#00E0FF>碧水港</color><color=#ffff00>[广东深圳]</color>",
     "PingServer": "miaowuhk.fcaugame.cn",
     "Servers": [
       {
