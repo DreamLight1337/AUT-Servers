@@ -1,0 +1,19 @@
+[
+    {
+        "$type": "StaticHttpRegionInfo, Assembly-CSharp",
+        "Name": "<color=#0000FF>方块服</color>[<color=#FFFF00>宿迁</color>]",
+        "PingServer": "player.amongusclub.cn",
+        "Servers": [
+            {
+                "Name": "http-1",
+                "Ip": "https://player.amongusclub.cn/",
+                "Port": 443,
+                "UseDtls": false,
+                "Players": 0,
+                "ConnectionFailures": 0
+            }
+        ],
+        "TargetServer": null,
+        "TranslateName": 1003
+    }
+]
